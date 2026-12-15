@@ -1,4 +1,6 @@
 # Excuses-as-a-Service
+ 
+Travaux de Leo DOBOS · [Réponses, vérifications et déploiement](REPONSES.md)
 
 Une petite API qui sert des excuses de développeur. C'est l'application fil rouge du cours Automation : vous n'avez pas à la modifier, vous allez construire la chaîne qui la met en production (conteneur, pipeline CI/CD, garde-fous).
 
